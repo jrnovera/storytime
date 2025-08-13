@@ -1,0 +1,14 @@
+[
+  {
+    "id": "santol",
+    "title": "Ang Santol",
+    "locked": false,
+    "cover": "../images/santol-cover.png"
+  },
+  {
+    "id": "eroplano",
+    "title": "Si Natoy sa Eroplano",
+    "locked": true,
+    "cover": "../images/eroplano-cover.png"
+  }
+]

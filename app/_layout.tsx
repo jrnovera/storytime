@@ -19,8 +19,13 @@ export default function RootLayout() {
 
   return (
     <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
-      <Stack>
-        <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+      <Stack screenOptions={{ headerShown: false }}>
+        {/** App stack: Home and feature screens */}
+        <Stack.Screen name="index" />
+        <Stack.Screen name="read-to-me" />
+        <Stack.Screen name="let-me-read" />
+        <Stack.Screen name="music" />
+        <Stack.Screen name="settings" />
         <Stack.Screen name="+not-found" />
       </Stack>
       <StatusBar style="auto" />
